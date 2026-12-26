@@ -1,0 +1,8 @@
+this is a.txt
+a is changed
+<<<<<<< HEAD
+this is in master
+=======
+in new branch b1
+>>>>>>> b1
+this is merge confit in git
